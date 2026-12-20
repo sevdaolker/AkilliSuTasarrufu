@@ -1,0 +1,70 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1">
+  <Class Name="AkilliSuTasarrufu.Siniflar.Kisi" Collapsed="true">
+    <Position X="2" Y="0.5" Width="2" />
+    <TypeIdentifier>
+      <HashCode>AIASAgAAAAAAAQAgAAAACAAAAAAAAgAAAQAAAACBAgI=</HashCode>
+      <FileName>Kisi.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.558" />
+  </Class>
+  <Class Name="AkilliSuTasarrufu.Siniflar.Kullanici" Collapsed="true">
+    <Position X="4.25" Y="2.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAQAAAAAAAAAAAAAAAACAAAAAAAAgAAAAAIAAAACAA=</HashCode>
+      <FileName>Kullanici.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="AkilliSuTasarrufu.Siniflar.Rapor" Collapsed="true">
+    <Position X="7.25" Y="0.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAEAAgABAAAAAACAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Rapor.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="AkilliSuTasarrufu.Siniflar.TasarrufRapor" Collapsed="true">
+    <Position X="7.25" Y="3" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AIAAAACAAAAAAAAEAgAAAAAAAAiACAAAAQgAAAAAAAA=</HashCode>
+      <FileName>TasarrufRapor.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" />
+  </Class>
+  <Class Name="AkilliSuTasarrufu.Siniflar.TuketimKaydi" Collapsed="true">
+    <Position X="2.25" Y="4.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>gBACAAAQAAAAAAEgAAAAIAAAAAAAAAAAAAAAAIAAAwA=</HashCode>
+      <FileName>TuketimKaydi.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="AkilliSuTasarrufu.Siniflar.Veri" Collapsed="true">
+    <Position X="3.75" Y="3.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAgAAAAAQAAAAAAAAAAAAAIIAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Veri.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="AkilliSuTasarrufu.Siniflar.YazdirYoneticisi" Collapsed="true">
+    <Position X="0.75" Y="3.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAACAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>YazdirYoneticisi.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="AkilliSuTasarrufu.Siniflar.Yonetici" Collapsed="true">
+    <Position X="0.75" Y="2.25" Width="1.5" />
+    <InheritanceLine Type="AkilliSuTasarrufu.Siniflar.Kisi" ManuallyRouted="true">
+      <Path>
+        <Point X="3" Y="1.062" />
+        <Point X="3" Y="1.875" />
+        <Point X="1.5" Y="1.875" />
+        <Point X="1.5" Y="2.25" />
+      </Path>
+    </InheritanceLine>
+    <TypeIdentifier>
+      <HashCode>AAAQAAAAAAAAAAAgAAAACAAAAAAAAgAAAAAAAAAAAAA=</HashCode>
+      <FileName>Yonetici.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>
